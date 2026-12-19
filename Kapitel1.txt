@@ -3,3 +3,5 @@
 ## Mitt kapitel
 
 Vi har börjat jobba med inledningen.
+
+Vi har fixat en bug
